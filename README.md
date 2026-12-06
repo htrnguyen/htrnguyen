@@ -102,5 +102,8 @@
 ### Telemetry
 
 <p align="center">
-  <img width="100%" src="https://aisq.dev/api/github-stats/htrnguyen?style=ufo&theme=light" alt="htrnguyen's animated GitHub stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://aisq.dev/api/github-stats/htrnguyen?style=ufo&theme=dark" />
+    <img width="100%" src="https://aisq.dev/api/github-stats/htrnguyen?style=ufo&theme=light" alt="htrnguyen's animated GitHub stats" />
+  </picture>
 </p>
